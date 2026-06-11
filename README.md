@@ -1,9 +1,5 @@
 # EmbedKit_charan
 
-## Name
-
-Your Full Name
-
 ## Description
 
 Implementation of an 8-byte circular (ring) buffer for `uint8_t` data using standard C.
